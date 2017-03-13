@@ -1,5 +1,3 @@
-# About GeSHi
-
 GeSHi started as a mod for the [phpBB](http://phpbb.net) forum system, to enable highlighting of more languages than the available (which can be roughly estimated to exactly 0 ;)). However, it quickly spawned into an entire project on its own. But now it has been released, work continues on a mod for phpBB - and hopefully for many forum systems, blogs and other web-based systems.
 
 Several systems are using GeSHi now, including:
