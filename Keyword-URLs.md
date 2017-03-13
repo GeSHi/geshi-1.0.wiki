@@ -1,6 +1,6 @@
 As of version 1.0.2, GeSHi allows you to specify a URL for keyword groups. This URL is used by GeSHi to convert the keywords in that group into URLs to appropriate documentation. And using `add_keyword_group` you can add functions and classes from your own projects and use the URL functionality to provide a link to your own API documentation.
 
-#### 3.13.1 Setting a URL for a Keyword Group
+#### Setting a URL for a Keyword Group
 
 
 
@@ -22,7 +22,7 @@ Of course, when you get to a language like Java, that puts its class documentati
 
 
 
-#### 3.13.2 Disabling a URL for a Keyword Group
+#### Disabling a URL for a Keyword Group
 
 
 
@@ -30,7 +30,7 @@ It’s easy to disable a URL for a keyword group: Simply use the method `set_url
 
 `$geshi->set_url_for_keyword_group($group, '');`
 
-#### 3.13.3 Disabling all URLs for Keywords
+#### Disabling all URLs for Keywords
 
 
 
@@ -38,7 +38,7 @@ As of GeSHi 1.0.7.18, you can disable all URL linking for keywords:
 
 `$geshi->enable_keyword_links(false);`
 
-#### 3.13.4 Styling Links
+#### Styling Links
 
 
 
@@ -63,7 +63,7 @@ And `$styles` is the stylesheet declarations to apply to the links.
 
 
 
-#### 3.13.5 Setting the Link Target
+#### Setting the Link Target
 
 
 
