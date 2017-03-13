@@ -1,6 +1,6 @@
 Using CSS to highlight your code instead of in-lining the styles is a definate bonus. Not only is it more compliant (the w3c is deprecating the style attribute in XHTML 2.0) but it results in far less outputted code - up to a whopping 90% saving - which makes a *huge* difference to those unlucky of us on modems!
 
-#### 3.3.1 Enabling CSS Classes
+#### Enabling CSS Classes
 
 
 
@@ -27,7 +27,7 @@ If classes are enabled when `parse_code()` is called, then the resultant source 
 
 
 
-#### 3.3.2 Setting the CSS class and ID
+#### Setting the CSS class and ID
 
 
 
@@ -48,7 +48,7 @@ CSS IDs are supposed to be unique, and you should use them as such. Basically, y
 
 
 
-#### 3.3.3 Getting the stylesheet for your code
+#### Getting the stylesheet for your code
 
 
 
@@ -137,7 +137,7 @@ echo '</body></html>';
 
 Before version 1.0.2, you needed to set the class of the code you wanted to be unique to the empty string. This limitation has been removed in version 1.0.2 - if you set the ID of a block of code, all styling will be done based on that ID alone.
 
-#### 3.3.4 Using an External Stylesheet
+#### Using an External Stylesheet
 
 
 
