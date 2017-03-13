@@ -1,6 +1,6 @@
 Controlling the case of the outputted source is an easy job with GeSHi. You can control which keywords are converted in case, and also control whether keywords are checked in a case sensitive manner.
 
-#### 3.5.1 Auto-Caps/NoCaps
+#### Auto-Caps/NoCaps
 
 
 
@@ -40,7 +40,7 @@ $geshi->set_case_keywords(GESHI_CAPS_LOWER);
 // No *way* the source will look right now ;)
 ```
 
-#### 3.5.2 Setting Case Sensitivity
+#### Setting Case Sensitivity
 
 
 
